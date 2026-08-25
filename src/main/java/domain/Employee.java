@@ -10,7 +10,46 @@ public class Employee extends User{
 
     private String role;
     private String area;
+    private double salary;
 
+    // Constructor
+
+    public Employee() {
+
+    }
+
+    public Employee(int id, String name, String lastName, String email, String phone, boolean status, String role, String area, double salary) {
+        super(id, name, lastName, email, phone, status);
+        this.role = role;
+        this.area = area;
+        this.salary = salary;
+    }
+
+    // Getters and setters
+
+    public String getRole() {
+        return role;
+    }
+
+    public void setRole(String role) {
+        this.role = role;
+    }
+
+    public String getArea() {
+        return area;
+    }
+
+    public void setArea(String area) {
+        this.area = area;
+    }
+
+    public double getSalary() {
+        return salary;
+    }
+
+    public void setSalary(double salary) {
+        this.salary = salary;
+    }
 
     // Methods
 

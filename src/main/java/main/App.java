@@ -1,6 +1,7 @@
 package main;
 
 import domain.Employee;
+import domain.User;
 
 public class App {
 
@@ -9,8 +10,16 @@ public class App {
 
         Employee employee = new Employee();
 
-        employee.create();
+        User user = new User("pp@mail.com", "3214567890");
+
+        employee.setId(70100100);
+
+        System.out.println("El correo  de pepito es " + user.getEmail());
+
+        //employee.create();
         employee.select();
+
+
 
     }
 
