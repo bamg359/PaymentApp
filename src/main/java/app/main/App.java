@@ -1,7 +1,7 @@
-package main;
+package app.main;
 
-import domain.Employee;
-import domain.User;
+import app.domain.Employee;
+import app.domain.User;
 
 public class App {
 
